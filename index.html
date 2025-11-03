@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malika | Personal Website</title>
+  <style>
+    /* ===== Reset & Base ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f9f9f9, #e8f0ff);
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #4b6cb7;
+      background: linear-gradient(to right, #182848, #4b6cb7);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #ffffff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #4b6cb7;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .about img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text h2 {
+      font-size: 2em;
+      color: #182848;
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      font-size: 1.1em;
+      margin-bottom: 10px;
+    }
+
+    .interests {
+      background: #f4f7ff;
+      border-radius: 15px;
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+    .interests h2 {
+      color: #182848;
+      margin-bottom: 20px;
+    }
+
+    .interests ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      font-size: 1.1em;
+    }
+
+    .interests li {
+      background: white;
+      border-radius: 10px;
+      padding: 10px 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .interests li:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #182848;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+    }
+
+    footer a {
+      color: #b3c7ff;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2em; }
+      .about { flex-direction: column; text-align: center; }
+      .about img { margin-bottom: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm Malika 🌸</h1>
+    <p>High school student from Kyrgyzstan, currently living in Astana</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#interests">Interests</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="about">
+    <img src="https://via.placeholder.com/250" alt="Malika's photo">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hello! I'm Malika, a high school student originally from the beautiful country of Kyrgyzstan. I currently live in Astana, where I’m pursuing my studies and exploring new opportunities to learn and grow.</p>
+      <p>I’m passionate about creativity, learning languages, and exploring different cultures. I also enjoy connecting with people around the world and sharing experiences that inspire growth and kindness.</p>
+    </div>
+  </section>
+
+  <section id="interests" class="interests">
+    <h2>My Interests</h2>
+    <ul>
+      <li>Reading & Writing</li>
+      <li>Traveling</li>
+      <li>Learning Languages</li>
+      <li>Art & Design</li>
+      <li>Music</li>
+      <li>Photography</li>
+    </ul>
+  </section>
+
+  <section id="contact" style="text-align:center;">
+    <h2>Contact Me</h2>
+    <p>You can reach me via email at <a href="mailto:malika@example.com">malika@example.com</a></p>
+    <p>or follow me on Instagram: <a href="#">@malika_official</a></p>
+  </section>
+
+  <footer>
+    <p>Made with ❤️ by Malika | © 2025 All rights reserved</p>
+  </footer>
+</body>
+</html>
